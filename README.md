@@ -33,5 +33,5 @@ defaults (issue/PR templates, workflows, the profile README, brand assets) here.
 ## LOGO
 
 Brand assets are generated from the shared Fabric visual language (see
-`fabric-docs/brand`). `LOGO/logo-dark.svg` / `LOGO/logo-white.svg` are the lockups;
-the `LOGO/favicon/` set feeds the org's favicon and touch icons.
+`fabric-docs/brand`). `LOGO/logo.svg` / `LOGO/logo.png` are the org avatar and
+lockup; the `LOGO/favicon/` set feeds the org's favicon and touch icons.
